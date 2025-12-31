@@ -1,0 +1,73 @@
+ .arrange-todo{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+        
+   
+}
+
+.todo-item{
+
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid #4CAF50;
+     
+    
+    
+
+    
+}
+
+.todo-input{
+   height: 30px;
+    width: 300px;
+    cursor: pointer;
+    border-radius: 5px;
+
+   
+
+}
+
+
+.input-flex {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+  
+
+
+
+
+.add-button{
+    height: 30px;
+    width: 80px;
+    background-color: #4CAF50;
+    color: rgb(28, 24, 24);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+} 
+
+ body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: bisque;
+  
+
+}
+
